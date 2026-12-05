@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#16171a" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="時間表">
@@ -22,8 +22,8 @@
    COLOUR neutral greys, ink-black primary, one coral accent for today/now, category tints
    TYPE Inter + Noto Sans TC, 4 sizes (28/18/14/12), tabular numbers
    LAYOUT laptop: rail (mini month + overview) | calendar | tabbed ledgers; tablet: calendar | ledgers; phone: stacked */
-:root{color-scheme:light dark;--bg:light-dark(#f5f5f6,#0d0e10);--sf:light-dark(#ffffff,#16171a);--sf2:light-dark(#f3f3f5,#1e1f23);--ln:light-dark(#e5e5e8,#2a2b30);--ln2:light-dark(#efeff1,#212226);--ink:light-dark(#111216,#ededf0);--mut:light-dark(#6b6f7b,#9a9ca7);--acc:light-dark(#e5484d,#ff6369);--pri:light-dark(#111216,#ededf0);--onpri:light-dark(#ffffff,#111216);--sh:0 1px 2px rgba(16,17,20,.04),0 1px 1px rgba(16,17,20,.03)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:light-dark(#f5f5f6,#0d0e10);--sf:light-dark(#ffffff,#16171a);--sf2:light-dark(#f3f3f5,#1e1f23);--ln:light-dark(#e5e5e8,#2a2b30);--ln2:light-dark(#efeff1,#212226);--ink:light-dark(#111216,#ededf0);--mut:light-dark(#6b6f7b,#9a9ca7);--acc:light-dark(#e5484d,#ff6369);--pri:light-dark(#111216,#ededf0);--onpri:light-dark(#ffffff,#111216);--sh:0 1px 2px rgba(16,17,20,.04),0 1px 1px rgba(16,17,20,.03)}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:14px/1.5 Inter,"Noto Sans TC",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
